@@ -1,26 +1,31 @@
 class Solution {
     public int[] maxSlidingWindow(int[] nums, int k) {
-        PriorityQueue<List<Integer>> maxHeap = new PriorityQueue<>((a,b) ->{
-           return Integer.compare(b.get(0),a.get(0));
-        });
+        Deque<Integer> dque = new ArrayDeque<>();
         int[] ans = new int[nums.length-k+1];
-        int x = 0;
-        int i = 0;
-        
-        for(int j = 0;j<nums.length;j++){
-            maxHeap.offer(List.of(nums[j],j));
-            
-            if(j-i+1>k){
-                i++;
-                while(maxHeap.peek().get(1)<i){
-                    maxHeap.poll();
+        int x = 0;;
+        for(int i = 0;i<k;i++){
+            if(dque.isEmpty()){
+                dque.addLast(i);
+            }
+            else{
+                while(!dque.isEmpty() && nums[dque.getLast()]<nums[i]){
+                    dque.removeLast();
                 }
+                dque.addLast(i);
             }
-            if(j-i+1==k){
-                ans[x++]=maxHeap.peek().get(0);
-            }
-
         }
+        for(int i = k;i<nums.length;i++){
+            ans[x++]=nums[dque.getFirst()];
+
+            while(!dque.isEmpty() && i-k==dque.getFirst()){
+                dque.removeFirst();
+            }
+            while(!dque.isEmpty() && nums[dque.getLast()]<nums[i]){
+                    dque.removeLast();
+                }
+            dque.addLast(i);
+        }
+        ans[x++]=nums[dque.getFirst()];
         return ans;
     }
 }
