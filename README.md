@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 | [0454-4sum-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0454-4sum-ii) |
 | [0724-find-pivot-index](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0724-find-pivot-index) |
+| [1357-apply-discount-every-n-orders](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0454-4sum-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0454-4sum-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Linked List
 |  |
 | ------- |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
+| [1357-apply-discount-every-n-orders](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Prefix Sum
 |  |
 | ------- |
