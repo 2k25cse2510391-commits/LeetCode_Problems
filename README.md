@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0118-pascals-triangle) |
 | [0217-contains-duplicate](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0303-range-sum-query-immutable) |
 | [0454-4sum-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0454-4sum-ii) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
 ## Design
 |  |
 | ------- |
@@ -210,4 +212,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0096-unique-binary-search-trees) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
