@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0454-4sum-ii) |
 | [0724-find-pivot-index](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0724-find-pivot-index) |
 | [1357-apply-discount-every-n-orders](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0454-4sum-ii](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0454-4sum-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/0079-word-search) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -235,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/1791-find-center-of-star-graph) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/2k25cse2510391-commits/LeetCode_Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
